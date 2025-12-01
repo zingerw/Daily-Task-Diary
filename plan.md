@@ -1,0 +1,5 @@
+- Provide a daily calendar view that displays each day and allows users to add, view, edit, and delete to-do items specific to that date.
+- For each day, include a diary section where users can write, view, edit, and delete a free-form journal entry tied to that date.
+- Support basic to-do item fields: title, optional description, status (e.g., completed or not), and optional due time within the selected day; enable marking items as complete and reordering within the day.
+- Enable navigation between days (previous/next and direct date selection), with the interface clearly indicating the currently selected date and its associated to-dos and diary entry.
+- Include lightweight filtering and search within the selected day (e.g., show all, completed, incomplete; text search across to-do titles/descriptions and the diary entry for that day).

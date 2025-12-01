@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* No global colors; components decide their own colors */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  /* Smooth gradient banding */
+  background-attachment: fixed;
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+}
+
+/* Simple icon placeholders (no external lib) */
+.i {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  position: relative;
+}
+.lucide-chevron-left::before,
+.lucide-chevron-right::before {
+  content: "";
+  position: absolute;
+  inset: 0.15em;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(225deg);
+}
+.lucide-chevron-right::before {
+  transform: rotate(45deg);
+}
+.lucide-chevron-up::before {
+  content: "";
+  position: absolute;
+  inset: 0.15em;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(135deg);
+}
+.lucide-chevron-down::before {
+  content: "";
+  position: absolute;
+  inset: 0.15em;
+  border-top: 2px solid currentColor;
+  border-right: 2px solid currentColor;
+  transform: rotate(315deg);
+}
+.lucide-edit-2::before {
+  content: "";
+  position: absolute;
+  inset: 0.2em;
+  border: 2px solid currentColor;
+  border-radius: 2px;
+}
+.lucide-trash-2::before {
+  content: "";
+  position: absolute;
+  inset: 0.2em;
+  border: 2px solid currentColor;
+  border-radius: 2px;
+  background: linear-gradient(45deg, transparent 40%, currentColor 40%, currentColor 60%, transparent 60%);
+}
